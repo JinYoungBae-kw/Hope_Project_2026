@@ -1,0 +1,51 @@
+﻿# Python cache / environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local data and generated outputs
+# Raw datasets, processed datasets, trained models, and experiment outputs are excluded.
+ppg_stress/data/
+ppg_stress/outputs/
+ppg_panic/data/
+ppg_panic/outputs/
+
+# Common generated artifacts
+*.pkl
+*.pickle
+*.joblib
+*.npz
+*.npy
+*.csv
+*.csv.gz
+*.xlsx
+*.xls
+*.pdf
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.webp
+
+# Keep educational notebooks unless explicitly removed
+!.ipynb
+
+# Notebook/runtime noise
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets/config
+.env
+.env.*
+
+# Accidental temporary folders
+새 폴더/
